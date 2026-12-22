@@ -58,3 +58,6 @@ updates:
     ignore:
       - dependency-name: "*jre"
         versions: [">= 26, < 29", ">= 30, < 33"]
+      # Bygg-imaget oppdateres manuelt sammen med JRE-en. Dependabot flytter
+      # JDK-suffikset (temurin-25 -> temurin-27) og kan ikke filtreres på LTS.
+      - dependency-name: "maven"
