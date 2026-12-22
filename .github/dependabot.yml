@@ -15,11 +15,19 @@ updates:
     registries:
       - "maven-github"
     cooldown:
-      default-days: 7
-    open-pull-requests-limit: 20
+      default-days: 3
+    open-pull-requests-limit: 25
     allow:
       - dependency-type: "direct"
     ignore:
       - dependency-name: "*"
         update-types:
           - "version-update:semver-major"
+    groups:
+      spring:
+        patterns:
+          - "org.springframework*"
+          - "io.spring*"
+      kotlin:
+        patterns:
+          - "org.jetbrains.kotlin*"
